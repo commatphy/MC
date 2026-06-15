@@ -1,0 +1,36 @@
+# Internal private services from the upstream project
+portal/
+supabase/
+matchqueue/
+queue/
+setup_fullhouse.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+.env
+
+# Node
+node_modules/
+
+# Local benchmark output
+*.log
+trial_*.json
+trial_*.txt
+benchmark_*.json
+benchmark_*.txt
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
